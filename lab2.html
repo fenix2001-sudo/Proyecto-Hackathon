@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laboratorio 2 - Pulse Watch</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-logo">
+      <img src="https://www.tecnacional.edu.ni/static/img/logo-inatec.png" alt="Logo">
+      <span>🖥️ Laboratorio de Monitoreo - Pulse Watc</span>
+    </div>
+    <div class="navbar-links">
+      <a href="home.html">Home</a>
+      <a href="lab1.html">Laboratorio 1</a>
+      <a href="lab2.html" class="active">Laboratorio 2</a>
+      <button id="logout-btn" onclick="handleLogout()">Cerrar Sesión</button>
+    </div>
+  </nav>
+  <header>
+    <img id="logo" src="https://www.tecnacional.edu.ni/static/img/logo-inatec.png" alt="Logo">
+    <h1>🖥️ Laboratorio 2 - Pulse Watch</h1>
+  </header>
+  <main>
+    <div id="computadoras" class="computadoras"></div>
+  </main>
+  <footer>
+    Proyecto de Soporte Técnico Innovador - INATEC
+  </footer>
+  <script src="script.js"></script>
+  <script>
+    iniciarSimulacion(13, 24); // Laboratorio 2: Estudiantes 13-24
+  </script>
+</body>
+</html>

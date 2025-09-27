@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - Pulse Watch</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-logo">
+      <img src="img/logo.png" alt="Logo">
+      <span>Pulse Watch</span>
+    </div>
+    <div class="navbar-links">
+      <a href="home.html" class="active">Home</a>
+      <a href="lab1.html">Laboratorio 1</a>
+      <a href="lab2.html">Laboratorio 2</a>
+      <button id="logout-btn" onclick="handleLogout()">Cerrar Sesión</button>
+    </div>
+  </nav>
+  <header>
+    <img id="logo" src="img/logoinatec.png" alt="Logo">
+    <h1>🖥️ Pulse Watch - Dashboard</h1>
+  </header>
+  <main>
+    <div class="dashboard">
+      <h2>Bienvenido al Sistema de Monitoreo</h2>
+      <div class="lab-links">
+        <button onclick="window.location.href='lab1.html'">Laboratorio 1</button>
+        <button onclick="window.location.href='lab2.html'">Laboratorio 2</button>
+      </div>
+    </div>
+  </main>
+  <footer>
+    Proyecto de Soporte Técnico Innovador - INATEC
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
